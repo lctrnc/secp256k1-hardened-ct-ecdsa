@@ -1,0 +1,15 @@
+================================================================================================================
+ SECP256K1 BRANCHLESS JACOBIAN ECDSA — DUDECT TIMING LEAKAGE AUDIT (Reparaz et al., DATE 2017)
+ Concept DOI: 10.5281/zenodo.24964109 | Samples/class: 20000 (40000 interleaved traces/test)
+ Timestamp: 2026-12-08 02:55:27 | Pinned Core: 4 (OK) | Timer freq: 19200000 Hz
+ Device: SM-F971B | SoC: SM8850
+ Threshold: |t| <= 4.5 => no statistically detectable leakage at N=20000/class
+================================================================================================================
+[T0] Control: JacVar (128-z0 vs full)  | max|t|=1063.79 (p 90) | raw t=-833.60 | m0/m1(p95)= 756.5/1449.6 | LEAK DETECTED (Control OK)
+[T1] BL-4b: Fixed vs Random scalar     | max|t|=1273.00 (p 75) | raw t=-755.19 | m0/m1(p95)=1190.7/1433.3 | LEAK DETECTED (FAIL)
+[T2] BL-4b: 128-lead-zero vs Full      | max|t|= 559.83 (p 95) | raw t=-249.03 | m0/m1(p95)=1348.7/1494.0 | LEAK DETECTED (FAIL)
+[T3] BL-4b: 48-zero-nib vs Dense       | max|t|= 229.34 (p 95) | raw t= -12.48 | m0/m1(p95)=1509.6/1520.5 | LEAK DETECTED (FAIL)
+[T4] BL-DAA: 128-lead-zero vs Full     | max|t|= 460.79 (p 50) | raw t=-350.42 | m0/m1(p95)=2843.2/3146.3 | LEAK DETECTED (FAIL)
+[T5] Full Sign (BL-4b): Fix vs Rand    | max|t|=1365.06 (p 75) | raw t=-260.42 | m0/m1(p95)=1731.4/1988.7 | LEAK DETECTED (FAIL)
+================================================================================================================
+ Saved logs to: results_bc8j_dudect.txt (sink=24472b0d4e10a87f)
