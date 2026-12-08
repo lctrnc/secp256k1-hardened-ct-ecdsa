@@ -1,0 +1,15 @@
+================================================================================================================
+ SECP256K1 HARDENED CT JACOBIAN ECDSA — DUDECT (VALUE-BARRIER + ARM64 FEAT_DIT)
+ Concept DOI: 10.5281/zenodo.24964109 | Samples/class: 20000 (40000 interleaved traces/test)
+ Timestamp: 2026-12-08 02:59:59 | Pinned Core: 4 (OK) | Timer: 19200000 Hz | ARM64 FEAT_DIT: ENABLED
+ Device: SM-F971B | SoC: SM8850
+================================================================================================================
+[T0] Control: JacVar (k=1 vs rand)     | max|t|=2906.59 (p 90) | raw t=-2263.36 | m0/m1(p95)=   5.9/1979.0 | LEAK DETECTED (Control OK)
+[T1] CT-4b: k=1 vs rand                | max|t|=   1.40 (p100) | raw t=   1.40 | m0/m1(p95)=2015.2/2014.9 | NO LEAK DETECTED (PASS)
+[T2] CT-4b: 128-bit k vs rand          | max|t|=   2.44 (p 75) | raw t=   0.53 | m0/m1(p95)=2029.2/2029.2 | NO LEAK DETECTED (PASS)
+[T3] CT-4b: k=n-1 vs rand              | max|t|=   1.08 (p 95) | raw t=  -0.81 | m0/m1(p95)=2029.2/2029.2 | NO LEAK DETECTED (PASS)
+[T4] CT-4b: 48-zero-nib vs dense       | max|t|=   1.57 (p 95) | raw t=  -0.84 | m0/m1(p95)=2029.2/2029.2 | NO LEAK DETECTED (PASS)
+[T5] CT-DAA: k=1 vs rand               | max|t|=   0.85 (p100) | raw t=   0.85 | m0/m1(p95)=4136.6/4136.4 | NO LEAK DETECTED (PASS)
+[T6] Full Sign (CT-4b): d=1 vs rand    | max|t|=   0.73 (p 99) | raw t=   0.44 | m0/m1(p95)=2548.7/2548.5 | NO LEAK DETECTED (PASS)
+================================================================================================================
+ Saved logs to: results_bc8j_dudect_ct.txt (sink=d441ba008bab087)
