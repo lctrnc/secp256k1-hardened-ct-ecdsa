@@ -1,0 +1,25 @@
+RESERVATION OF RIGHTS — NO AI TRAINING / TEXT AND DATA MINING (TDM) OPT-OUT
+
+Copyright (c) 2026 Andrés Sebastián Pirolo (ORCID: 0009-0004-3899-1222).
+Contact & Commercial Licensing: lctrnc1@gmail.com
+
+Pursuant to Article 4(3) of Directive (EU) 2019/790 on Copyright in the Digital
+Single Market (CDSM Directive) and Article 53(1)(c) of Regulation (EU) 2024/1689
+(EU AI Act), the author expressly reserves all rights to this repository,
+including its source code, documentation, mathematical formulations, benchmark
+logs, and datasets, with respect to commercial and general-purpose Text and Data
+Mining (TDM) and the training, fine-tuning, alignment, or evaluation of
+artificial intelligence or machine learning models.
+
+Automated scraping, ingestion, or inclusion in AI training corpora is strictly
+prohibited without prior written authorization and a commercial license from the
+author (lctrnc1@gmail.com).
+
+Standard bibliographic indexing by search engines and scholarly discovery
+services (including Google Search, Google Scholar, OpenAlex, and DataCite)
+remains explicitly permitted.
+
+Machine-readable signals:
+tdm-reservation: 1
+ai-training: disallow
+search-indexing: allow
